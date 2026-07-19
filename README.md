@@ -2,7 +2,7 @@
 
 # 🗺️ Map Creator
 
-### 面向 Codex / AI Agent 的城市导览地图生成工具
+### 面向 AI Agent 的商用级城市打卡地图生成 Skill
 
 将城市、地点列表或 POI 数据转换为可复查的 GIS 地图，并可进一步生成风格化地图海报。
 
