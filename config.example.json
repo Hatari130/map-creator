@@ -1,7 +1,10 @@
 {
   "amap": {
     "api_key": "填写你的高德地图 Web 服务 API Key",
-    "timeout": 12
+    "timeout": 12,
+    "min_request_interval": 0.8,
+    "qps_retries": 3,
+    "qps_retry_delay": 1.5
   },
   "gpt_image": {
     "api_key": "填写你的 OpenAI API Key",

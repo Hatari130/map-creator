@@ -82,7 +82,10 @@ python -m pip install -r requirements.txt
 {
   "amap": {
     "api_key": "你的高德地图 Web 服务 API Key",
-    "timeout": 12
+    "timeout": 12,
+    "min_request_interval": 0.8,
+    "qps_retries": 3,
+    "qps_retry_delay": 1.5
   },
   "gpt_image": {
     "api_key": "你的 OpenAI API Key",
@@ -96,6 +99,8 @@ python -m pip install -r requirements.txt
   }
 }
 ```
+
+`min_request_interval` 会在相邻高德请求之间留出最小间隔；遇到高德的 `CUQPS_HAS_EXCEEDED_THE_LIMIT` 时，客户端会按 `qps_retry_delay` 指定的初始等待时间自动退避重试，最多重试 `qps_retries` 次。默认值适合个人 Web 服务 Key。
 
 也可以使用环境变量：
 
