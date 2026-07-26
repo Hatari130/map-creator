@@ -13,6 +13,9 @@ DEFAULT_CONFIG = {
     "amap": {
         "api_key": "",
         "timeout": 12,
+        "min_request_interval": 0.8,
+        "qps_retries": 3,
+        "qps_retry_delay": 1.5,
     },
     "gpt_image": {
         "api_key": "",
